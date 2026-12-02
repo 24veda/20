@@ -1,0 +1,12 @@
+GRAMSURAKSHA — START HERE
+
+1. Read README_GS.md.
+2. Read HARDWARE_WIRING_GUIDE.md and CALIBRATION_GUIDE.md.
+3. Configure environment variables using env.gs.example (do not share secrets).
+4. Start the backend with START_SERVER.bat.
+5. Upload arduino_uno_gramsuraksha.ino to Arduino Uno R3.
+6. Start START_BRIDGE.bat and choose the Uno COM port.
+
+Hardware: Uno USB only; DHT11 D4, water A0, soil A1.
+The 50 location records are proposed coverage locations, not connected sensor stations.
+This is a prototype, not an official/certified warning service.

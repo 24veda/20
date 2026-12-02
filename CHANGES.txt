@@ -1,0 +1,13 @@
+GRAMSURAKSHA implementation update
+
+- Replaced Arduino firmware with Uno USB-only DHT11 + water A0 + soil A1 output.
+- Removed obsolete ESP32 sketch.
+- Added named gs_usb_bridge.py entry point and USB bridge startup script.
+- Added additive database migrations for raw ADC and raw DHT fields.
+- Added persistent calibration backend and calibrated value derivation.
+- Added 50 proposed location registry entries; unverified districts/coordinates remain null.
+- Added device assignment and alert acknowledgement APIs.
+- Added dashboard operations panel for calibration, location registry and alert history.
+- Added wiring, calibration, API and deployment documentation.
+
+Verification: see TEST_REPORT.md. Hardware and live Render deployment were not tested.

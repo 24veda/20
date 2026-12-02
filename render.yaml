@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: gramsuraksha
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python gs_stdlib_server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: GS_AI_PROVIDER
+        value: groq
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GS_ADMIN_TOKEN
+        generateValue: true
+      - key: GS_ALERTS_ENABLED
+        value: "0"
